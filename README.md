@@ -54,7 +54,7 @@ Tujuan utama aplikasi ini:
 
 1. **Clone repositori ini** (jika mengunduh dari GitHub):
    ```bash
-   git clone <URL_REPOSITORI_GITHUB_ANDA>
+   git clone https://github.com/jpr-exe/230069_PROJECT_ALJABAR_LINEAR.git
    cd 230069_PROJECT_ALJABAR_LINEAR
    ```
 
