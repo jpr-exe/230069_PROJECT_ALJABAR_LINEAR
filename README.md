@@ -132,3 +132,4 @@ Seluruh logika matematika dipusatkan di `utils/aljabarLinier.ts` (kecuali tampil
 | **Nilai Eigen ($\lambda$)** | $\det(M - \lambda I) = 0 \Rightarrow \lambda^2 - \text{tr}\cdot\lambda + \det = 0$ | `hitungNilaiEigen(M)` |
 | **Vektor Eigen ($\mathbf{v}$)** | $(M - \lambda I)\mathbf{v} = \mathbf{0}$ + normalisasi | `hitungVektorEigen(M, lambda)`, `panjangVektor(v)`, `normalisasi(v)`, `analisisEigen(M)` |
 | **Invers Matriks `2×2`** | $M^{-1} = \frac{1}{\det(M)}\text{adj}(M)$, verifikasi $M^{-1}\cdot M = I$ | `InverseSteps` di `components/eigen/inverse-steps.tsx` |
+# 230069_PROJECT_ALJABAR_LINEAR
